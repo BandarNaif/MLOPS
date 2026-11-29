@@ -1,0 +1,121 @@
+ticket_id,created_at,channel,text
+T261114-0001,2026-11-14 00:05:00,app,hello status of my request for a registration document
+T261114-0002,2026-11-14 00:07:00,app,I need to renew my ownership record thanks
+T261114-0003,2026-11-14 00:17:00,web,need a receipt for my the booking payment please advise
+T261114-0004,2026-11-14 00:24:00,web,I did not receive the one time code on the mobile app
+T261114-0005,2026-11-14 00:29:00,call_center,username is not recognised when I sign in today
+T261114-0006,2026-11-14 00:36:00,web,
+T261114-0007,2026-11-14 00:45:00,app,The app is very slow on the home screen
+T261114-0008,2026-11-14 00:52:00,web,can I change the branch for my visit tomorrow asap
+T261114-0009,2026-11-14 00:59:00,web,I need a printed license with a stamp
+T261114-0010,2026-11-14 01:03:00,web,"good morning, username is not recognised when I sign in since yesterday"
+T261114-0011,2026-11-14 01:11:00,web,urgent: the amount deducted for the renewal is more than the listed fee please advise
+T261114-0012,2026-11-14 01:18:00,app,Urgent: username is not recognised when i sign in on the website asap
+T261114-0013,2026-11-14 01:30:00,app,   
+T261114-0014,2026-11-14 01:36:00,web,upload button does not work on the documents section
+T261114-0015,2026-11-14 01:38:00,app,hello I get error 500 on the checkout step
+T261114-0016,2026-11-14 01:50:00,web,I get error 500 on the documents section
+T261114-0017,2026-11-14 01:58:00,web,Please help i want my money back for the booking
+T261114-0018,2026-11-14 02:01:00,app,"Hi, requesting an official registration document"
+T261114-0019,2026-11-14 02:08:00,app,the amount deducted for the renewal is more than the listed fee asap
+T261114-0020,2026-11-14 02:18:00,web,"hi, the verification code never reaches my phone on the mobile app thanks"
+T261114-0020,2026-11-14 02:22:00,web,The application form is not loading
+T261114-0022,2026-11-14 02:28:00,call_center,please help I would like an earlier appointment than tomorrow thank you.
+T261114-0023,2026-11-14 02:36:00,web,urgent: I get error 500 on the documents section please advise
+T261114-0024,2026-11-14 02:42:00,call_center,"hi, the system gives a server error on the home screen please advise"
+T261114-0025,2026-11-14 02:52:00,call_center,what time is my appointment tomorrow
+T261114-0026,2026-11-14 02:58:00,web,REQUESTING AN OFFICIAL STATEMENT LETTER?
+T261114-0027,2026-11-14 03:08:00,web,the app crashes when I open the application form thanks
+T261114-0028,2026-11-14 03:15:00,call_center,please help I was charged twice for my subscription please advise
+T261114-0029,2026-11-14 03:17:00,app,"good morning, how do I get a copy of my certificate thank you."
+T261114-0030,2026-11-14 03:26:00,web,I missed my appointment and need a new one Sunday morning thank you.
+T261114-0031,2026-11-14 03:33:00,web,"hi, I get error 500 on the dashboard"
+T261114-0032,2026-11-14 03:43:00,web,The ownership record i received has a spelling mistake in my name?
+T261114-0033,2026-11-14 03:49:00,web,hello refund has not arrived after cancelling the booking please advise
+T261114-0034,2026-11-14 03:56:00,fax,please help requesting an official permit
+T261114-0035,2026-11-14 03:59:00,app,"good morning, I get error 500 on the checkout step asap"
+T261114-0036,2026-11-14 04:07:00,web,I cannot log in to my account after the update asap
+T261114-0037,2026-11-14 04:14:00,app,why is there an extra charge on my bill for the license thank you.
+T261114-0038,2026-11-14 04:20:00,app,the website shows a blank screen on the dashboard
+T261114-0039,2026-11-14 04:28:00,call_center,"hi, why is there an extra charge on my bill for my subscription please advise"
+T261114-0040,2026-11-14 04:35:00,app,Urgent: the app is very slow on the dashboard?
+T261114-0041,2026-11-14 04:45:00,web,urgent: the invoice for the service fee shows the wrong amount thanks
+T261114-0042,14/11/2026 25:99,app,The certificate i received has a spelling mistake in my name thank you.
+T261114-0043,2026-11-14 04:59:00,web,urgent: I need to renew my ownership record asap
+T261114-0044,2026-11-14 05:04:00,app,"good morning, I want to replace a lost certificate"
+T261114-0045,2026-11-14 05:09:00,call_center,please help I want my money back for the permit please advise
+T261114-0046,2026-11-14 05:21:00,web,please help please cancel my appointment on this month
+T261114-0047,2026-11-14 05:28:00,call_center,THE APP CRASHES WHEN I OPEN THE HOME SCREEN
+T261114-0048,2026-11-14 05:32:00,web,urgent: cannot reset my password after the update thanks
+T261114-0049,2026-11-14 05:39:00,call_center,Cannot reset my password after the update please advise
+T261114-0050,2026-11-14 05:48:00,call_center,urgent: what papers are required to issue a ownership record
+T261114-0051,2026-11-14 05:52:00,web,what time is my appointment next week thanks
+T261114-0052,2026-11-14 06:00:00,call_center,my payment for the permit failed but the money was taken
+T261114-0053,2026-11-14 06:04:00,app,hello my account is locked on the website please advise
+T261114-0054,2026-11-14 06:14:00,web,my account is locked since yesterday?
+T261114-0055,2026-11-14 06:24:00,call_center,please help need to move my booking to the earliest date
+T261114-0056,2026-11-14 06:29:00,app,please help I missed my appointment and need a new one next week thanks
+T261114-0057,2026-11-14 06:38:00,web,how can I get a refund for the booking
+T261114-0058,2026-11-14 06:43:00,app,help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help help 
+T261114-0059,2026-11-14 06:52:00,web,urgent: status of my request for a permit thank you.
+T261114-0060,2026-11-14 06:55:00,call_center,"Good morning, i cannot log in to my account and i need access urgently please advise"
+T261114-0061,2026-11-14 07:05:00,app,"hi, requesting an official license please advise"
+T261114-0062,2026-11-14 07:13:00,call_center,Urgent: i would like an earlier appointment than the afternoon thank you.
+T261114-0063,2026-11-14 07:17:00,app,"Hi, the services page is not loading"
+T261114-0064,2026-11-14 07:22:00,web,URGENT: REQUESTING AN OFFICIAL OWNERSHIP RECORD
+T261114-0065,2026-11-14 07:33:00,web,
+T261114-0066,2026-11-14 07:39:00,call_center,the app is very slow on the home screen?
+T261114-0067,2026-11-14 07:45:00,web,"Good morning, requesting an official permit asap"
+T261114-0068,2026-11-14 07:55:00,call_center,please help payment was declined when paying for the permit thank you.
+T261114-0069,2026-11-14 08:02:00,call_center,"good morning, the invoice for the renewal shows the wrong amount?"
+T261114-0070,2026-11-14 08:06:00,call_center,urgent: where can I download my certificate
+T261114-0071,2026-11-14 08:15:00,,please help I cannot log in to my account on the mobile app
+T261114-0072,2026-11-14 08:22:00,web,refund has not arrived after cancelling the renewal asap
+T261114-0073,2026-11-14 08:25:00,app,"Good morning, is walk in allowed or do i need an appointment this month thanks"
+T261114-0074,2026-11-14 08:34:00,web,my statement letter has not been issued yet
+T261114-0075,2026-11-14 08:40:00,web,the website shows a blank screen on the services page?
+T261114-0076,2026-11-14 08:47:00,call_center,how can I reschedule my appointment to Sunday morning
+T261114-0077,2026-11-14 08:56:00,app,urgent: two factor authentication is not working on the website asap
+T261114-0078,2026-11-14 09:01:00,web,my account was suspended after the update thanks
+T261114-0079,2026-11-14 09:06:00,web,"HI, THE AMOUNT DEDUCTED FOR THE RENEWAL IS MORE THAN THE LISTED FEE?"
+T261114-0080,2026-11-14 09:13:00,app,HELLO WHAT PAPERS ARE REQUIRED TO ISSUE A LICENSE
+T261114-0081,2026-11-14 09:25:00,web,Please help the verification code never reaches my phone on the website
+T261114-0082,2026-11-14 09:33:00,call_center,"GOOD MORNING, I MISSED MY APPOINTMENT AND NEED A NEW ONE SUNDAY MORNING"
+T261114-0083,2026-11-14 09:37:00,call_center,Urgent: why is there an extra charge on my bill for my subscription thank you.
+T261114-0084,2026-11-14 09:44:00,call_center,"good morning, the application form keeps timing out thank you."
+T261114-0085,2026-11-14 09:53:00,web,hello are there any available slots tomorrow asap
+T261114-0086,2026-11-14 09:57:00,call_center,hello I paid the fee for the permit but it still shows unpaid
+T261114-0087,2026-11-14 10:04:00,web,the services page is not loading asap
+T261114-0088,2026-11-14 10:11:00,web,"good morning, my account is locked on the website"
+T261114-0089,2026-11-14 10:19:00,web,please help where can I download my statement letter
+T261114-0090,2026-11-14 10:29:00,app,I want my money back for the permit
+T261114-0091,2026-11-14 10:31:00,app,please help the app is very slow on the documents section thanks
+T261114-0092,2026-11-14 10:43:00,web,Are there any available slots this month asap
+T261114-0093,2026-11-14 10:50:00,web,urgent: need to move my booking to tomorrow asap
+T261114-0094,2026-11-14 10:57:00,call_center,"good morning, what papers are required to issue a permit asap"
+T261114-0095,2026-11-14 11:01:00,web,Hello the checkout step shows a broken layout on my phone thank you.
+T261114-0096,2026-11-14 11:11:00,web,THE VERIFICATION CODE NEVER REACHES MY PHONE AFTER THE UPDATE THANKS
+T261114-0097,2026-11-14 11:12:00,call_center,can I change the branch for my visit the afternoon
+T261114-0098,2026-11-14 11:24:00,web,I cannot log in to my account on the mobile app?
+T261114-0099,2026-11-14 11:26:00,web,PLEASE HELP CAN I CHANGE THE BRANCH FOR MY VISIT THE AFTERNOON ASAP
+T261114-0100,2026-11-14 11:38:00,web,Please help status of my request for a license
+T261114-0101,2026-11-14 11:41:00,app,hello the home screen is not loading
+T261114-0102,2026-11-14 11:51:00,app,"HI, MY STATEMENT LETTER HAS NOT BEEN ISSUED YET?"
+T261114-0103,2026-11-14 11:56:00,web,the app crashes when I open the dashboard
+T261114-0104,2026-11-14 12:05:00,web,"good morning, my card was debited two times for the the renewal fee"
+T261114-0105,2026-11-14 12:13:00,web,please help two factor authentication is not working today
+T261114-0106,2026-11-14 12:20:00,call_center,I paid the fee for the permit but it still shows unpaid
+T261114-0107,2026-11-14 12:23:00,app,Need to move my booking to this month asap
+T261114-0108,2026-11-14 12:33:00,app,"Good morning, please cancel my appointment on the earliest date"
+T261114-0109,2026-11-14 12:40:00,call_center,I cannot log in to my account on the mobile app
+T261114-0110,2026-11-14 12:48:00,call_center,"Good morning, cannot reset my password on the website"
+T261114-0111,2026-11-14 12:50:00,call_center,how do I change the mobile number on my account since yesterday please advise
+T261114-0112,2026-11-14 13:01:00,call_center,"good morning, confirm my visit scheduled for next week thank you."
+T261114-0113,2026-11-14 13:06:00,web,I want to book an appointment for this month?
+T261114-0114,2026-11-14 13:14:00,web,PLEASE HELP CONFIRM MY VISIT SCHEDULED FOR SUNDAY MORNING
+T261114-0115,2026-11-14 13:18:00,web,HELLO THE PAGE FREEZES WHEN I SUBMIT THE DOCUMENTS SECTION THANKS
+T261114-0116,2026-11-14 13:28:00,web,username is not recognised when I sign in after the update
+T261114-0117,2026-11-14 13:35:00,web,"good morning, I need a printed certificate with a stamp"
+T261114-0118,2026-11-14 13:41:00,web,please help is walk in allowed or do I need an appointment this month thank you.
+T261114-0119,2026-11-14 13:48:00,app,"GOOD MORNING, THE AMOUNT DEDUCTED FOR MY SUBSCRIPTION IS MORE THAN THE LISTED FEE PLEASE ADVISE"
+T261114-0120,2026-11-14 13:53:00,app,the home screen shows a broken layout on my phone

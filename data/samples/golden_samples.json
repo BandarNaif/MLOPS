@@ -1,0 +1,52 @@
+[
+  {
+    "text": "I was charged twice for the renewal",
+    "expected_label": "payment",
+    "expected_confidence": 0.9628
+  },
+  {
+    "text": "Forgot my password and the reset link does not arrive!",
+    "expected_label": "account_access",
+    "expected_confidence": 0.9051
+  },
+  {
+    "text": "The app crashes when I open the dashboard",
+    "expected_label": "technical_error",
+    "expected_confidence": 0.9741
+  },
+  {
+    "text": "How can I reschedule my appointment to next week?",
+    "expected_label": "appointment",
+    "expected_confidence": 0.9736
+  },
+  {
+    "text": "I need to renew my license",
+    "expected_label": "document_request",
+    "expected_confidence": 0.9549
+  },
+  {
+    "text": "  URGENT:   my ACCOUNT is locked since yesterday  ",
+    "expected_label": "account_access",
+    "expected_confidence": 0.9417
+  },
+  {
+    "text": "Refund has not arrived after cancelling my subscription.",
+    "expected_label": "payment",
+    "expected_confidence": 0.9765
+  },
+  {
+    "text": "I get error 500 on the application form",
+    "expected_label": "technical_error",
+    "expected_confidence": 0.9806
+  },
+  {
+    "text": "Are there any available slots tomorrow?",
+    "expected_label": "appointment",
+    "expected_confidence": 0.8302
+  },
+  {
+    "text": "Where can I download my certificate?",
+    "expected_label": "document_request",
+    "expected_confidence": 0.9773
+  }
+]

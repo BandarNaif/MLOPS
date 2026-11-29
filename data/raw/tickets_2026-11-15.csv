@@ -1,0 +1,121 @@
+ticket_id,created_at,channel,text
+T261115-0001,2026-11-15 00:06:00,call_center,I paid the fee for my subscription but it still shows unpaid
+T261115-0002,2026-11-15 00:08:00,call_center,HELLO I WANT MY MONEY BACK FOR THE BOOKING THANK YOU.
+T261115-0003,2026-11-15 00:19:00,call_center,"hi, shipment is delayed at the warehouse?"
+T261115-0004,2026-11-15 00:23:00,web,urgent: tracking number shows no movement for my shipment thank you.
+T261115-0005,2026-11-15 00:28:00,web,please help how do I change the mobile number on my account on the website
+T261115-0006,2026-11-15 00:36:00,app,hello how can I reschedule my appointment to this month asap
+T261115-0007,2026-11-15 00:46:00,web,"hi, please cancel my appointment on the earliest date asap"
+T261115-0008,2026-11-15 00:54:00,app,hello my registration document has not been issued yet
+T261115-0009,2026-11-15 01:00:00,app,I was charged twice for the permit thanks
+T261115-0010,2026-11-15 01:08:00,web,how do I change the mobile number on my account on the mobile app?
+T261115-0011,2026-11-15 01:16:00,web,hello need a receipt for my the renewal payment asap
+T261115-0012,2026-11-15 01:23:00,call_center,hello the invoice for the service fee shows the wrong amount thanks
+T261115-0013,2026-11-15 01:25:00,app,"good morning, my card was debited two times for the the service fee fee please advise"
+T261115-0014,2026-11-15 01:36:00,web,please help the courier marked delivered but nothing arrived asap
+T261115-0015,2026-11-15 01:41:00,call_center,please help I need a printed certificate with a stamp
+T261115-0016,2026-11-15 01:45:00,call_center,"hi, I cannot log in to my account on the mobile app"
+T261115-0017,2026-11-15 01:52:00,web,"hi, my certificate has not been issued yet asap"
+T261115-0018,2026-11-15 02:04:00,web,"good morning, the documents section shows a broken layout on my phone please advise"
+T261115-0019,2026-11-15 02:08:00,web,"good morning, package was sent to the wrong city"
+T261115-0020,2026-11-15 02:14:00,web,Upload button does not work on the dashboard asap
+T261115-0021,2026-11-15 02:20:00,call_center,"good morning, status of my request for a permit"
+T261115-0022,2026-11-15 02:28:00,web,the home screen keeps timing out
+T261115-0023,2026-11-15 02:37:00,app,hello I want to replace a lost permit
+T261115-0024,2026-11-15 02:42:00,app,urgent: delivery driver could not find my address thank you.
+T261115-0025,2026-11-15 02:49:00,web,the courier marked delivered but nothing arrived asap
+T261115-0026,2026-11-15 02:55:00,app,hello I paid the fee for the license but it still shows unpaid
+T261115-0027,2026-11-15 03:06:00,app,urgent: where is my delivery package
+T261115-0028,2026-11-15 03:10:00,web,hello tracking number shows no movement for my shipment?
+T261115-0029,2026-11-15 03:20:00,call_center,two factor authentication is not working since yesterday asap
+T261115-0030,2026-11-15 03:23:00,call_center,please help my parcel arrived damaged
+T261115-0031,2026-11-15 03:35:00,web,the courier did not deliver my parcel?
+T261115-0032,2026-11-15 03:39:00,app,"hi, the courier did not deliver my parcel"
+T261115-0033,2026-11-15 03:47:00,app,"good morning, the home screen keeps timing out"
+T261115-0034,2026-11-15 03:54:00,web,urgent: my parcel arrived damaged
+T261115-0035,2026-11-15 04:01:00,app,The app crashes when i open the services page?
+T261115-0036,2026-11-15 04:06:00,web,"hi, I paid the fee for the service fee but it still shows unpaid thank you."
+T261115-0037,2026-11-15 04:16:00,call_center,"hi, package was sent to the wrong city"
+T261115-0038,2026-11-15 04:23:00,web,"hi, the courier marked delivered but nothing arrived please advise"
+T261115-0039,2026-11-15 04:31:00,call_center,please help the statement letter I received has a spelling mistake in my name thank you.
+T261115-0040,2026-11-15 04:34:00,call_center,requesting an official permit
+T261115-0041,2026-11-15 04:46:00,call_center,hello I was charged twice for the service fee asap
+T261115-0042,2026-11-15 04:53:00,web,please help the courier did not deliver my parcel
+T261115-0043,2026-11-15 04:56:00,call_center,please help my account was suspended on the website asap
+T261115-0044,2026-11-15 05:02:00,web,How long does it take to issue a permit
+T261115-0045,2026-11-15 05:10:00,call_center,my parcel arrived damaged?
+T261115-0046,2026-11-15 05:21:00,web,my card was debited two times for the the renewal fee
+T261115-0047,2026-11-15 05:24:00,web,please help delivery driver could not find my address asap
+T261115-0048,2026-11-15 05:33:00,call_center,Please help the website shows a blank screen on the checkout step
+T261115-0049,2026-11-15 05:38:00,call_center,hello package was sent to the wrong city
+T261115-0050,2026-11-15 05:44:00,web,"hi, how do I change the mobile number on my account after the update?"
+T261115-0051,2026-11-15 05:56:00,web,please help confirm my visit scheduled for Sunday morning thank you.
+T261115-0052,2026-11-15 05:59:00,web,please help where is my delivery package?
+T261115-0053,2026-11-15 06:07:00,app,how do I track my package asap
+T261115-0054,2026-11-15 06:16:00,call_center,"good morning, refund has not arrived after cancelling the service fee"
+T261115-0055,2026-11-15 06:22:00,web,forgot my password and the reset link does not arrive and I need access urgently thank you.
+T261115-0056,2026-11-15 06:30:00,web,"hi, my parcel arrived damaged please advise"
+T261115-0057,2026-11-15 06:36:00,call_center,please help package was sent to the wrong city thanks
+T261115-0058,2026-11-15 06:40:00,app,urgent: the app is very slow on the checkout step
+T261115-0059,2026-11-15 06:49:00,call_center,my account is locked and I need access urgently asap
+T261115-0060,2026-11-15 06:59:00,web,upload button does not work on the application form asap
+T261115-0061,2026-11-15 07:02:00,web,urgent: need to move my booking to the earliest date thank you.
+T261115-0062,2026-11-15 07:11:00,call_center,hello my parcel arrived damaged
+T261115-0063,2026-11-15 07:19:00,app,"hi, delivery driver could not find my address"
+T261115-0064,2026-11-15 07:25:00,call_center,refund has not arrived after cancelling the permit
+T261115-0065,2026-11-15 07:30:00,web,hello tracking number shows no movement for my shipment
+T261115-0066,2026-11-15 07:36:00,call_center,"good morning, the application form shows a broken layout on my phone?"
+T261115-0067,2026-11-15 07:46:00,call_center,"hi, my parcel arrived damaged"
+T261115-0068,2026-11-15 07:55:00,web,hello the page freezes when I submit the checkout step?
+T261115-0069,2026-11-15 07:58:00,call_center,urgent: tracking number shows no movement for my shipment thank you.
+T261115-0070,2026-11-15 08:03:00,web,urgent: what papers are required to issue a ownership record thank you.
+T261115-0071,2026-11-15 08:14:00,app,urgent: the invoice for the booking shows the wrong amount thank you.
+T261115-0072,2026-11-15 08:22:00,web,the courier did not deliver my parcel?
+T261115-0073,2026-11-15 08:25:00,web,"hi, payment was declined when paying for my subscription"
+T261115-0074,2026-11-15 08:34:00,web,urgent: how do I get a copy of my statement letter please advise
+T261115-0075,2026-11-15 08:44:00,call_center,shipment is delayed at the warehouse thanks
+T261115-0076,2026-11-15 08:50:00,call_center,"hi, my account was suspended today"
+T261115-0077,2026-11-15 08:53:00,web,Please help two factor authentication is not working today asap
+T261115-0078,2026-11-15 09:01:00,web,urgent: package was sent to the wrong city thanks
+T261115-0079,2026-11-15 09:09:00,web,tracking number shows no movement for my shipment
+T261115-0080,2026-11-15 09:18:00,app,urgent: where is my delivery package?
+T261115-0081,2026-11-15 09:23:00,call_center,the application form shows a broken layout on my phone
+T261115-0082,2026-11-15 09:31:00,call_center,Hello the app crashes when i open the home screen
+T261115-0083,2026-11-15 09:35:00,app,my parcel arrived damaged
+T261115-0084,2026-11-15 09:41:00,web,hello I want to replace a lost license?
+T261115-0085,2026-11-15 09:52:00,app,shipment is delayed at the warehouse thanks
+T261115-0086,2026-11-15 10:00:00,call_center,urgent: delivery driver could not find my address?
+T261115-0087,2026-11-15 10:06:00,call_center,my parcel arrived damaged?
+T261115-0088,2026-11-15 10:11:00,web,urgent: tracking number shows no movement for my shipment
+T261115-0089,2026-11-15 10:19:00,call_center,package was sent to the wrong city
+T261115-0090,2026-11-15 10:25:00,call_center,Urgent: cannot reset my password after the update
+T261115-0091,2026-11-15 10:32:00,web,I need a printed certificate with a stamp
+T261115-0092,2026-11-15 10:40:00,app,where is my delivery package
+T261115-0093,2026-11-15 10:49:00,web,Urgent: what papers are required to issue a statement letter
+T261115-0094,2026-11-15 10:55:00,web,hello need to change the delivery address for my parcel thank you.
+T261115-0095,2026-11-15 11:03:00,call_center,Is walk in allowed or do i need an appointment the earliest date
+T261115-0096,2026-11-15 11:09:00,web,I want to replace a lost statement letter please advise
+T261115-0097,2026-11-15 11:15:00,call_center,"hi, I need a printed permit with a stamp"
+T261115-0098,2026-11-15 11:25:00,app,please help delivery driver could not find my address?
+T261115-0099,2026-11-15 11:31:00,web,the courier did not deliver my parcel?
+T261115-0100,2026-11-15 11:39:00,web,urgent: package was sent to the wrong city?
+T261115-0101,2026-11-15 11:42:00,web,urgent: how do I track my package?
+T261115-0102,2026-11-15 11:49:00,app,"good morning, two factor authentication is not working since yesterday please advise"
+T261115-0103,2026-11-15 11:54:00,web,urgent: tracking number shows no movement for my shipment thank you.
+T261115-0104,2026-11-15 12:05:00,web,Are there any available slots next week?
+T261115-0105,2026-11-15 12:10:00,web,Can i change the branch for my visit sunday morning thanks
+T261115-0106,2026-11-15 12:21:00,web,"hi, the invoice for the license shows the wrong amount thank you."
+T261115-0107,2026-11-15 12:27:00,web,please help need to change the delivery address for my parcel asap
+T261115-0108,2026-11-15 12:32:00,app,hello no appointment slots are shown for this month thanks
+T261115-0109,2026-11-15 12:37:00,web,"hi, where is my delivery package"
+T261115-0110,2026-11-15 12:49:00,web,how do I change the mobile number on my account today
+T261115-0111,2026-11-15 12:53:00,app,urgent: the courier marked delivered but nothing arrived
+T261115-0112,2026-11-15 13:03:00,web,"hi, need to change the delivery address for my parcel please advise"
+T261115-0113,2026-11-15 13:09:00,web,hello the website shows a blank screen on the services page
+T261115-0114,2026-11-15 13:16:00,web,hello how do I track my package
+T261115-0115,2026-11-15 13:19:00,call_center,urgent: tracking number shows no movement for my shipment please advise
+T261115-0116,2026-11-15 13:29:00,web,hello tracking number shows no movement for my shipment thank you.
+T261115-0117,2026-11-15 13:37:00,web,package was sent to the wrong city asap
+T261115-0118,2026-11-15 13:40:00,web,urgent: how can I get a refund for the service fee
+T261115-0119,2026-11-15 13:47:00,app,urgent: shipment is delayed at the warehouse?
+T261115-0120,2026-11-15 13:57:00,web,please help my ownership record has not been issued yet

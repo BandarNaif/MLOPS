@@ -1,0 +1,261 @@
+text,label
+"Hi, the system gives a server error on the application form",technical_error
+hello is walk in allowed or do I need an appointment Sunday morning thanks,document_request
+The website shows a blank screen on the documents section,technical_error
+Urgent: confirm my visit scheduled for this month please advise,appointment
+two factor authentication is not working and I need access urgently,account_access
+"good morning, need a receipt for my my subscription payment",payment
+urgent: I would like an earlier appointment than next week,appointment
+need a receipt for my the renewal payment?,payment
+hello I need a printed certificate with a stamp?,document_request
+please cancel my appointment on the afternoon thank you.,appointment
+Please help need a receipt for my the renewal payment asap,payment
+please help the app is very slow on the application form thanks,technical_error
+"Hi, username is not recognised when i sign in on the website please advise",account_access
+"Good morning, payment was declined when paying for the renewal",payment
+hello the registration document I received has a spelling mistake in my name,document_request
+refund has not arrived after cancelling the service fee asap,payment
+hello my account was suspended after the update,account_access
+I want my money back for the license,payment
+hello username is not recognised when I sign in on the website please advise,account_access
+"Good morning, the application form shows a broken layout on my phone thanks",technical_error
+Urgent: payment was declined when paying for the permit,payment
+why is there an extra charge on my bill for my subscription asap,payment
+"Good morning, i paid the fee for my subscription but it still shows unpaid",payment
+how long does it take to issue a statement letter thanks,document_request
+I get error 500 on the documents section,technical_error
+I want to replace a lost certificate,document_request
+"good morning, can you send my registration document by email",document_request
+Hello login keeps saying wrong password and i need access urgently thanks,account_access
+"good morning, how can I reschedule my appointment to tomorrow please advise",appointment
+Please help what time is my appointment sunday morning thanks,appointment
+I see an unexpected error message on the documents section asap,technical_error
+THE PAGE FREEZES WHEN I SUBMIT THE HOME SCREEN,technical_error
+Hello i get error 500 on the checkout step,technical_error
+"hi, I want to book an appointment for the afternoon thank you.",appointment
+I see an unexpected error message on the checkout step asap,technical_error
+please help is walk in allowed or do I need an appointment this month,appointment
+"Hi, i see an unexpected error message on the application form please advise",technical_error
+the app is very slow on the home screen thanks,technical_error
+"Hi, the invoice for the service fee shows the wrong amount?",payment
+hello cannot reset my password today thank you.,account_access
+"good morning, I missed my appointment and need a new one this month please advise",appointment
+Hello what papers are required to issue a certificate please advise,document_request
+"hi, I paid the fee for the license but it still shows unpaid thanks",payment
+I need a printed certificate with a stamp thanks,document_request
+"good morning, requesting an official ownership record thank you.",document_request
+Hello the website shows a blank screen on the checkout step,technical_error
+"Hi, forgot my password and the reset link does not arrive today",account_access
+the system gives a server error on the checkout step thank you.,technical_error
+need to update my email address for sign in on the website asap,account_access
+hello how do I change the mobile number on my account on the website,account_access
+username is not recognised when I sign in after the update asap,account_access
+refund has not arrived after cancelling the service fee,appointment
+what papers are required to issue a registration document?,document_request
+please help how can I get a refund for the permit asap,payment
+THE VERIFICATION CODE NEVER REACHES MY PHONE AND I NEED ACCESS URGENTLY PLEASE ADVISE,account_access
+the verification code never reaches my phone after the update,account_access
+"good morning, I paid the fee for the booking but it still shows unpaid asap",payment
+"hi, my account is locked since yesterday?",account_access
+how do I get a copy of my license thanks,document_request
+URGENT: PLEASE CANCEL MY APPOINTMENT ON THE EARLIEST DATE,appointment
+how do I change the mobile number on my account on the mobile app please advise,account_access
+hello no appointment slots are shown for this month asap,appointment
+Please help confirm my visit scheduled for sunday morning thanks,appointment
+please help need to update my email address for sign in after the update thank you.,account_access
+I see an unexpected error message on the dashboard asap,technical_error
+urgent: how can I reschedule my appointment to next week,appointment
+hello two factor authentication is not working on the mobile app,account_access
+"good morning, how can I reschedule my appointment to next week thanks",appointment
+"good morning, need to move my booking to this month thank you.",appointment
+urgent: I see an unexpected error message on the dashboard please advise,technical_error
+"good morning, my card was debited two times for the the license fee",payment
+need a receipt for my the booking payment please advise,payment
+my account is locked after the update?,account_access
+Urgent: what time is my appointment tomorrow,appointment
+"good morning, the invoice for the renewal shows the wrong amount?",payment
+urgent: the amount deducted for the service fee is more than the listed fee?,payment
+my statement letter has not been issued yet,document_request
+username is not recognised when I sign in on the website,account_access
+My account was suspended since yesterday,account_access
+please help no appointment slots are shown for the afternoon thanks,appointment
+"hi, I paid the fee for the service fee but it still shows unpaid",payment
+urgent: requesting an official certificate,document_request
+payment was declined when paying for my subscription please advise,payment
+please help upload button does not work on the dashboard thank you.,technical_error
+How can i get a refund for my subscription,payment
+upload button does not work on the checkout step thank you.,technical_error
+hello confirm my visit scheduled for the afternoon?,appointment
+hello where can I download my ownership record thanks,document_request
+Urgent: the app crashes when i open the application form?,technical_error
+urgent: need to update my email address for sign in today,account_access
+Please help the app crashes when i open the dashboard,technical_error
+"hi, two factor authentication is not working today?",account_access
+hello confirm my visit scheduled for the afternoon asap,appointment
+hello how do I get a copy of my ownership record,document_request
+PLEASE HELP I WOULD LIKE AN EARLIER APPOINTMENT THAN TOMORROW,appointment
+"hi, my account is locked after the update thanks",account_access
+is walk in allowed or do I need an appointment the afternoon,appointment
+hello payment was declined when paying for the service fee,payment
+Please help no appointment slots are shown for the earliest date please advise,appointment
+urgent: I did not receive the one time code today,account_access
+cannot reset my password today thanks,account_access
+please help need to update my email address for sign in today,account_access
+urgent: my card was debited two times for the the license fee please advise,technical_error
+CAN YOU SEND MY REGISTRATION DOCUMENT BY EMAIL THANK YOU.,document_request
+hello what time is my appointment next week thanks,appointment
+I want to replace a lost permit?,document_request
+"GOOD MORNING, I WAS CHARGED TWICE FOR THE PERMIT",payment
+"hi, the services page is not loading",technical_error
+no appointment slots are shown for Sunday morning asap,appointment
+please help is walk in allowed or do I need an appointment this month thank you.,appointment
+"good morning, I want to replace a lost certificate please advise",document_request
+"hi, I cannot log in to my account since yesterday please advise",account_access
+"Hi, requesting an official permit thanks",document_request
+confirm my visit scheduled for the afternoon,appointment
+hello how do I get a copy of my permit,document_request
+please help I missed my appointment and need a new one the afternoon thanks,account_access
+"Hi, refund has not arrived after cancelling the permit thanks",payment
+"hi, I need to renew my permit",document_request
+where can I download my permit,document_request
+"hi, are there any available slots next week please advise",appointment
+Urgent: the verification code never reaches my phone since yesterday,account_access
+please help status of my request for a certificate?,document_request
+"hi, payment was declined when paying for the service fee thank you.",payment
+please help the website shows a blank screen on the documents section thanks,technical_error
+I get error 500 on the services page asap,technical_error
+hello I paid the fee for the service fee but it still shows unpaid,payment
+urgent: I see an unexpected error message on the application form,technical_error
+Hello login keeps saying wrong password and i need access urgently,account_access
+Please help login keeps saying wrong password after the update thank you.,account_access
+the website shows a blank screen on the application form asap,technical_error
+hello the app is very slow on the services page,technical_error
+HELLO CAN YOU SEND MY CERTIFICATE BY EMAIL,document_request
+I paid the fee for the permit but it still shows unpaid thank you.,payment
+"good morning, the invoice for the license shows the wrong amount",payment
+hello confirm my visit scheduled for tomorrow thanks,appointment
+CAN I CHANGE THE BRANCH FOR MY VISIT NEXT WEEK PLEASE ADVISE,appointment
+urgent: the system gives a server error on the documents section,technical_error
+please help the system gives a server error on the home screen asap,technical_error
+"Good morning, two factor authentication is not working today thanks",account_access
+Urgent: need a receipt for my the service fee payment,payment
+HOW CAN I GET A REFUND FOR MY SUBSCRIPTION PLEASE ADVISE,payment
+I want my money back for the booking,payment
+the invoice for the license shows the wrong amount,payment
+the verification code never reaches my phone since yesterday please advise,account_access
+"Hi, the system gives a server error on the checkout step thanks",technical_error
+"hi, the permit I received has a spelling mistake in my name",document_request
+the ownership record I received has a spelling mistake in my name,document_request
+please help how can I get a refund for the permit please advise,payment
+the website shows a blank screen on the services page asap,account_access
+"Hi, the website shows a blank screen on the application form",payment
+I see an unexpected error message on the application form asap,technical_error
+"HI, PLEASE CANCEL MY APPOINTMENT ON THE EARLIEST DATE PLEASE ADVISE",appointment
+hello the permit I received has a spelling mistake in my name thanks,document_request
+"Hi, refund has not arrived after cancelling the license thanks",payment
+how do I get a copy of my statement letter,document_request
+the verification code never reaches my phone on the website please advise,account_access
+Urgent: can you send my registration document by email please advise,document_request
+I paid the fee for the service fee but it still shows unpaid,payment
+The amount deducted for the renewal is more than the listed fee,payment
+urgent: I want to replace a lost registration document,document_request
+urgent: the dashboard is not loading,technical_error
+MY CARD WAS DEBITED TWO TIMES FOR THE MY SUBSCRIPTION FEE?,payment
+ARE THERE ANY AVAILABLE SLOTS NEXT WEEK THANK YOU.,appointment
+can you send my statement letter by email thank you.,document_request
+the amount deducted for the booking is more than the listed fee,payment
+no appointment slots are shown for tomorrow?,appointment
+The page freezes when i submit the home screen asap,technical_error
+I did not receive the one time code on the website,account_access
+please help I get error 500 on the documents section asap,technical_error
+two factor authentication is not working on the website please advise,account_access
+the home screen keeps timing out,technical_error
+"HI, THE DASHBOARD KEEPS TIMING OUT THANKS",technical_error
+hello the app is very slow on the application form?,document_request
+Please help is walk in allowed or do i need an appointment the afternoon,appointment
+urgent: the statement letter I received has a spelling mistake in my name?,document_request
+"hi, need a receipt for my the service fee payment please advise",payment
+need to move my booking to the afternoon asap,appointment
+hello the app crashes when I open the application form asap,technical_error
+"good morning, my payment for my subscription failed but the money was taken thanks",payment
+"hi, I need to renew my permit",document_request
+please help payment was declined when paying for the booking,payment
+I missed my appointment and need a new one the earliest date,appointment
+hello need to update my email address for sign in on the mobile app,account_access
+hello how do I get a copy of my statement letter,document_request
+please help I need to renew my ownership record thanks,document_request
+please help how do I change the mobile number on my account after the update please advise,account_access
+I DID NOT RECEIVE THE ONE TIME CODE ON THE WEBSITE,document_request
+what time is my appointment Sunday morning please advise,appointment
+CAN I CHANGE THE BRANCH FOR MY VISIT THE AFTERNOON?,appointment
+two factor authentication is not working on the website?,account_access
+"good morning, please cancel my appointment on Sunday morning",appointment
+login keeps saying wrong password today thank you.,account_access
+urgent: the system gives a server error on the home screen,technical_error
+urgent: can I change the branch for my visit next week,appointment
+hello what time is my appointment the earliest date asap,appointment
+please help I need to renew my statement letter thanks,document_request
+urgent: my payment for the service fee failed but the money was taken,payment
+"hi, I missed my appointment and need a new one the afternoon asap",appointment
+can you send my license by email,document_request
+"HI, THE SYSTEM GIVES A SERVER ERROR ON THE APPLICATION FORM",technical_error
+please help my account is locked and I need access urgently?,account_access
+urgent: I want my money back for the service fee?,payment
+I would like an earlier appointment than the earliest date,appointment
+please help how do I change the mobile number on my account after the update please advise,account_access
+please help two factor authentication is not working on the website,account_access
+hello my account was suspended on the mobile app?,account_access
+Hello refund has not arrived after cancelling the permit,payment
+my payment for the service fee failed but the money was taken thank you.,payment
+my certificate has not been issued yet thanks,document_request
+payment was declined when paying for the permit,payment
+the form will not submit on the home screen,technical_error
+"good morning, the system gives a server error on the home screen thank you.",technical_error
+WHAT PAPERS ARE REQUIRED TO ISSUE A STATEMENT LETTER THANK YOU.,document_request
+I need a printed permit with a stamp?,document_request
+"good morning, please cancel my appointment on the earliest date",appointment
+urgent: I was charged twice for the service fee,payment
+URGENT: I WANT TO REPLACE A LOST LICENSE,document_request
+PLEASE HELP HOW LONG DOES IT TAKE TO ISSUE A STATEMENT LETTER?,document_request
+"hi, payment was declined when paying for my subscription please advise",payment
+Hello upload button does not work on the dashboard,technical_error
+IS WALK IN ALLOWED OR DO I NEED AN APPOINTMENT NEXT WEEK ASAP,appointment
+What time is my appointment next week,appointment
+Please help upload button does not work on the documents section thanks,technical_error
+refund has not arrived after cancelling the license thank you.,payment
+need to move my booking to this month,appointment
+please help I was charged twice for the service fee?,payment
+urgent: my ownership record has not been issued yet thank you.,document_request
+"Good morning, login keeps saying wrong password on the website",account_access
+confirm my visit scheduled for the afternoon,document_request
+login keeps saying wrong password today,account_access
+Where can i download my registration document?,document_request
+Hello i need to renew my ownership record,document_request
+the certificate I received has a spelling mistake in my name,document_request
+"good morning, the form will not submit on the application form",technical_error
+Hello my permit has not been issued yet,document_request
+urgent: how can I reschedule my appointment to tomorrow please advise,appointment
+"hi, I would like an earlier appointment than this month?",appointment
+the dashboard is not loading,technical_error
+hello the checkout step keeps timing out?,technical_error
+the page freezes when I submit the application form please advise,technical_error
+are there any available slots Sunday morning,appointment
+"hi, I did not receive the one time code on the mobile app thanks",account_access
+urgent: the app is very slow on the services page,document_request
+the system gives a server error on the checkout step asap,technical_error
+I did not receive the one time code since yesterday thanks,account_access
+please help the system gives a server error on the home screen thank you.,technical_error
+what time is my appointment tomorrow,appointment
+Hello requesting an official permit,document_request
+urgent: are there any available slots next week thanks,appointment
+"Hi, i get error 500 on the documents section",technical_error
+"good morning, the website shows a blank screen on the documents section",technical_error
+"hi, I would like an earlier appointment than this month?",appointment
+HELLO MY CARD WAS DEBITED TWO TIMES FOR THE MY SUBSCRIPTION FEE ASAP,payment
+Please help login keeps saying wrong password on the mobile app thank you.,account_access
+please help need to update my email address for sign in since yesterday asap,account_access
+"HI, THE APP IS VERY SLOW ON THE SERVICES PAGE THANKS",technical_error
+the system gives a server error on the dashboard,technical_error
+what papers are required to issue a permit please advise,document_request
+please help my account is locked after the update?,account_access
+Urgent: the amount deducted for the renewal is more than the listed fee please advise,payment
