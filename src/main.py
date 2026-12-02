@@ -1,8 +1,14 @@
 from fastapi import FastAPI
+from src.preprocess import prepare
+from src.model import TicketModel
+from src.config import *
 
+x=prepare("  URGENT:   my ACCOUNT is locked!! ")
 app = FastAPI()
 @app.get("/health")
 def health():
-    return {"status": "ok"}
+    m = TicketModel(MODEL_PATH)
+    y,conf= m.predict([x])
+    return {f"status": f"{y}"}
 
 
